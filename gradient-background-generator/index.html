@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradient Background Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 Gradient Background Generator</h1>
+    <div class="gradient-preview" id="gradient"></div>
+    <div class="controls">
+      <input type="color" id="color1" value="#ff4e50" />
+      <input type="color" id="color2" value="#f9d423" />
+      <button id="random-btn">Random Gradient</button>
+    </div>
+    <p id="css-code">background: linear-gradient(to right, #ff4e50, #f9d423);</p>
+    <button id="copy-btn">Copy CSS</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
